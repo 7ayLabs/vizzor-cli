@@ -1,0 +1,12 @@
+# Publish only the built bundle. Source, config, and tooling stay out of
+# the tarball — the published package is dist/ + README + LICENSE.
+src/
+node_modules/
+tsconfig.json
+tsup.config.ts
+.gitignore
+*.log
+.env
+.env.local
+.DS_Store
+pnpm-lock.yaml

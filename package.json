@@ -1,0 +1,53 @@
+{
+  "name": "@vizzor/cli",
+  "version": "0.1.0",
+  "description": "Vizzor CLI — pair your account and run predictions from your terminal against the hosted Vizzor engine.",
+  "type": "module",
+  "bin": {
+    "vizzor": "./dist/index.js"
+  },
+  "files": [
+    "dist/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "pnpm build"
+  },
+  "keywords": [
+    "vizzor",
+    "crypto",
+    "cli",
+    "predictions",
+    "ai"
+  ],
+  "license": "MIT",
+  "homepage": "https://vizzor.ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/7ayLabs/vizzor-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/7ayLabs/vizzor-cli/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "packageManager": "pnpm@9.15.0",
+  "dependencies": {
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsup": "^8.3.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
