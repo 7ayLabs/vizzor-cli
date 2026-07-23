@@ -13,9 +13,15 @@ export interface TokenPayload {
 }
 
 export function decodeTokenPayload(token: string): TokenPayload | undefined {
-  const firstDot = token.indexOf('.');
-  if (firstDot <= 0) return undefined;
-  const b64 = token.slice(0, firstDot);
+  // Mirror the engine verifier's tolerance: strip an optional
+  // `vizzor_auth_v1.` prefix, then take everything before the LAST dot as the
+  // payload (the trailing segment is the HMAC signature).
+  const stripped = token.startsWith('vizzor_auth_v1.')
+    ? token.slice('vizzor_auth_v1.'.length)
+    : token;
+  const lastDot = stripped.lastIndexOf('.');
+  if (lastDot <= 0) return undefined;
+  const b64 = stripped.slice(0, lastDot);
   try {
     const json = Buffer.from(b64, 'base64url').toString('utf8');
     const payload = JSON.parse(json) as Partial<TokenPayload>;

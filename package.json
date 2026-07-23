@@ -1,6 +1,6 @@
 {
   "name": "@vizzor/console",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Vizzor CLI — pair your account and run predictions from your terminal against the hosted Vizzor engine.",
   "type": "module",
   "bin": {
@@ -31,10 +31,10 @@
   "homepage": "https://vizzor.ai",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/7ayLabs/vizzor-cli.git"
+    "url": "git+https://github.com/7ayLabs/vizzor-console.git"
   },
   "bugs": {
-    "url": "https://github.com/7ayLabs/vizzor-cli/issues"
+    "url": "https://github.com/7ayLabs/vizzor-console/issues"
   },
   "publishConfig": {
     "access": "public",
