@@ -1,4 +1,4 @@
-# @vizzor/cli
+# @vizzor/console
 
 The Vizzor command-line client. Pair your account once, then run predictions,
 scans, and chat from your terminal against the hosted Vizzor engine.
@@ -10,7 +10,7 @@ the streamed response.
 ## Install
 
 ```bash
-npm install -g @vizzor/cli
+npm install -g @vizzor/console
 ```
 
 ## Pair

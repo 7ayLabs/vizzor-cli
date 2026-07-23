@@ -1,5 +1,5 @@
 {
-  "name": "@vizzor/cli",
+  "name": "@vizzor/console",
   "version": "0.1.0",
   "description": "Vizzor CLI — pair your account and run predictions from your terminal against the hosted Vizzor engine.",
   "type": "module",
